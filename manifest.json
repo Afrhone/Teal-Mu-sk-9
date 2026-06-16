@@ -1,0 +1,13 @@
+{
+  "name": "teal-defi-protocol",
+  "version": "0.1.0",
+  "contracts": [
+    "TEALToken.sol",
+    "TEALArchitectureRegistry.sol",
+    "TEALEscrow.sol",
+    "TEALExchange.sol"
+  ],
+  "supply_model": "fixed supply minted once at deployment, no token sale module",
+  "default_solidity": "0.8.24",
+  "openzeppelin": "5.x compatible imports"
+}
